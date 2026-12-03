@@ -26902,7 +26902,7 @@
     "obs_id": 415258127,
     "observed_on": "2026-11-12",
     "user": "yctsai0602",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/764612167/small.jpg",
     "dist_to_unit_m": 1367.9,
@@ -27084,7 +27084,7 @@
     "obs_id": 414838758,
     "observed_on": "2026-11-15",
     "user": "ra31rain",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763758112/small.jpg",
     "dist_to_unit_m": 743.4,
@@ -27266,7 +27266,7 @@
     "obs_id": 414839200,
     "observed_on": "2026-11-15",
     "user": "ra31rain",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/763758814/small.jpg",
     "dist_to_unit_m": 3.1,
@@ -27311,5 +27311,31 @@
     "dist_to_unit_m": 25.0,
     "lat": 24.9672840079,
     "lng": 121.6203884219
+  },
+  {
+    "unit_id": "ERG-023",
+    "taxon_id": 633687,
+    "obs_id": 418362763,
+    "observed_on": "2026-12-03",
+    "user": "ytmao",
+    "quality": "needs_id",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770789126/small.jpg",
+    "dist_to_unit_m": 1664.5,
+    "lat": 24.9701938349,
+    "lng": 121.6082668304
+  },
+  {
+    "unit_id": "ERG-062",
+    "taxon_id": 930304,
+    "obs_id": 418363601,
+    "observed_on": "2026-12-03",
+    "user": "ytmao",
+    "quality": "needs_id",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770804540/small.jpg",
+    "dist_to_unit_m": 1484.8,
+    "lat": 24.9701938349,
+    "lng": 121.6082668304
   }
 ]
