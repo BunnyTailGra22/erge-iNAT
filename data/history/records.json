@@ -27318,7 +27318,7 @@
     "obs_id": 418362763,
     "observed_on": "2026-12-03",
     "user": "ytmao",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770789126/small.jpg",
     "dist_to_unit_m": 1664.5,
@@ -27337,5 +27337,18 @@
     "dist_to_unit_m": 1484.8,
     "lat": 24.9701938349,
     "lng": 121.6082668304
+  },
+  {
+    "unit_id": "ERG-047",
+    "taxon_id": 764696,
+    "obs_id": 418841679,
+    "observed_on": "2026-12-04",
+    "user": "tsaumuii",
+    "quality": "needs_id",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771754678/small.jpg",
+    "dist_to_unit_m": 384.8,
+    "lat": 24.9699542455,
+    "lng": 121.6213657667
   }
 ]
