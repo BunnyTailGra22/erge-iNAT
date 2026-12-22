@@ -19996,6 +19996,32 @@
   {
     "unit_id": "ERG-047",
     "taxon_id": 764696,
+    "obs_id": 421164087,
+    "observed_on": "2025-11-15",
+    "user": "isyuan",
+    "quality": "research",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776496254/small.jpg",
+    "dist_to_unit_m": 48.7,
+    "lat": 24.9667881374,
+    "lng": 121.6236422499
+  },
+  {
+    "unit_id": "ERG-092",
+    "taxon_id": 751095,
+    "obs_id": 421165465,
+    "observed_on": "2025-11-15",
+    "user": "isyuan",
+    "quality": "research",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/776498318/small.jpg",
+    "dist_to_unit_m": 48.2,
+    "lat": 24.9676483125,
+    "lng": 121.6205769412
+  },
+  {
+    "unit_id": "ERG-047",
+    "taxon_id": 764696,
     "obs_id": 326733972,
     "observed_on": "2025-11-15",
     "user": "patsychingling",
