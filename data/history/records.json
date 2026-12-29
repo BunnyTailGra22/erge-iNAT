@@ -19804,7 +19804,7 @@
     "obs_id": 324457726,
     "observed_on": "2025-11-02",
     "user": "erose1",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://static.inaturalist.org/photos/587261367/small.jpg",
     "dist_to_unit_m": 7.0,
@@ -24120,7 +24120,7 @@
     "obs_id": 353390347,
     "observed_on": "2026-04-25",
     "user": "bunnytailgrass",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/644816060/small.jpg",
     "dist_to_unit_m": 0.0,
@@ -24393,7 +24393,7 @@
     "obs_id": 353459363,
     "observed_on": "2026-04-25",
     "user": "bunnytailgrass",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/644924436/small.jpg",
     "dist_to_unit_m": 0.0,
@@ -25290,7 +25290,7 @@
     "obs_id": 383881316,
     "observed_on": "2026-07-22",
     "user": "bunnytailgrass",
-    "quality": "needs_id",
+    "quality": "research",
     "phenophase": "",
     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/702650148/small.jpg",
     "dist_to_unit_m": 233.8,
@@ -27417,6 +27417,19 @@
     "lng": 121.6207719536
   },
   {
+    "unit_id": "ERG-089",
+    "taxon_id": 627203,
+    "obs_id": 422266338,
+    "observed_on": "2026-12-27",
+    "user": "isyuan",
+    "quality": "research",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778766990/small.jpg",
+    "dist_to_unit_m": 74.9,
+    "lat": 24.9671972222,
+    "lng": 121.61985
+  },
+  {
     "unit_id": "ERG-087",
     "taxon_id": 627207,
     "obs_id": 422035087,
@@ -27428,5 +27441,18 @@
     "dist_to_unit_m": 12.9,
     "lat": 24.9672351265,
     "lng": 121.6206414818
+  },
+  {
+    "unit_id": "ERG-071",
+    "taxon_id": 774384,
+    "obs_id": 422264129,
+    "observed_on": "2026-12-27",
+    "user": "isyuan",
+    "quality": "research",
+    "phenophase": "",
+    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/778762405/small.jpg",
+    "dist_to_unit_m": 205.5,
+    "lat": 24.9685138889,
+    "lng": 121.6205083333
   }
 ]
